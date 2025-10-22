@@ -1,0 +1,89 @@
+Assumptions we made
+
+-- Whether which kind of lineup (4,3,3) or (3,5,2) or whatever , we are assigning positions from 1 to 11 from top to bottom taking  right to left
+
+ eg : 
+
+ 01 02 03  
+ 04 05 06 07
+ 08 09 10
+ 11 
+
+
+ 01 02 03 04
+ 05 06 07
+ 08 09 10
+ 11 
+
+
+--  2 teams are involved in the game
+    Distinct teamID = 2 ID s
+
+--  11 players per a team , 15 players per a squad 
+    Distinct playerID = 15 ID s
+
+
+-------------------------------------
+
+Symbol set 
+
+
+team ID
+ 0 - team 1
+ 1 - team 2
+
+Players
+ 0000 - Player 1
+ 0001 - Player 2
+ 0010 - Player 3
+ 0011 - Player 4
+ 0100 - Player 5
+ 0101 - Player 6
+ 0110 - Player 7
+ 0111 - Player 8
+ 1000 - Player 9
+ 1001 - Player 10
+ 1010 - Player 11
+
+(12-15 extra plyers)
+
+Positions
+ 0000 - Pos 1
+ 0001 - Pos 2
+ 0010 - Pos 3
+ 0011 - Pos 4
+ 0100 - Pos 5
+ 0101 - Pos 6
+ 0110 - Pos 7
+ 0111 - Pos 8
+ 1000 - Pos 9
+ 1001 - Pos 10
+ 1010 - Pos 11
+
+
+Captain 
+ 1 - Captain
+ 0 - not the captain
+
+
+------------------------------------------------
+
+teamID = 1 bit (2 teams) 
+player_in_position = 4 bits
+
+_ | _ _ _ _ | _ _ _ _ | _ _ _ _ | _ _ _ _ | _ _ _ _ | _ _ _ _ | _ _ _ _ | _ _ _ _ | _ _ _ _ | _ _ _ _ | _ _ _ _ 
+
+Set 01 : Teams
+Set 02 : Position 01
+(eg : 0000 - Player o1 in pos 01)
+Set 03 : Position 02
+... likewise go on
+Set 12 : Position 11 
+
+
+with hamming code applied ,
+
+_ | _ _ _ _ | _ _ _ _ | _ _ _ _ | _ _ _ _ | _ _ R6 _ _ | _ _ _ _ | _ _ _ _ | _ _ _ _ | _ R5 _ _ _ | _ _ _ _ R4 | _ _ _ R3  _  R2 R1
+
+
+

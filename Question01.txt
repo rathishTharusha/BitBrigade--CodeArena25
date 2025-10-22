@@ -1,0 +1,41 @@
+Assumptions made
+
+--  2 teams are involved in whole transmission
+    Distinct teamID = 2 ID s
+    
+--  11 players per a team , 15 players per a squad (When a concussion injury happens, team player can be replaced)
+    Distinct playerID = 15 ID s
+
+--  20 over game , 6 balls per over 
+    Distinct ballnumber = 120 ID s
+
+--  Scores that can be obtained per a single ball = 1,2,3,4,5,6 
+    Distinct score per ball = 7 ID s
+
+--  Ways for being out = Bowled , Caught , LBW , Run out
+    Distinct out types = 4 ID s
+
+--  Extras = Wide , No ball
+    Distinct extra types = 2 ID s
+
+
+-- Bit Allocation 
+Batting TeamID = 1 bit
+
+Batting PlayerID  = 4 bits
+Balling PlayerID = 4 bits
+
+Ball Number =  7 bits
+
+Ball Type =  4 bits -- Output  = Bowled , Caught , LBW , Run out , Wide , No ball , 1,2,3,4,5,6
+
+Without Hamming Code Applied
+Total Number of Bits = 20 bits
+
+_ | _ _ _ _ | _ _ _ _ | _ _ _ _ _ _ _ | _ _ _ 
+
+
+With Hamming Code Applied
+Total Number of Bits = 26 bits
+
+_ _ _ _ _ _ _ _ _ _ R5 _ _ _ _ _ _ _ R4 _ _ _ R3 _ R2 R1 
